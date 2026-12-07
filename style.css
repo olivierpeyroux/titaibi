@@ -1,12 +1,64 @@
 body {
+  margin: 0;
   font-family: Georgia, serif;
-  background-color: #f3e7d3;
   color: #1d3c4a;
-  text-align: center;
-  padding: 40px;
+  background-color: white;
 }
 
-h1 {
-  font-size: 48px;
+/* En-tête : logo à gauche, menu à droite */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+.logo {
+  font-size: 28px;
+  color: #1d3c4a;
+  text-decoration: none;
+}
+nav a {
+  margin-left: 20px;
+  color: #1d3c4a;
+  text-decoration: none;
+}
+nav a:hover {
   color: #e86a4f;
+}
+
+/* Toutes les sections ont de l'espace autour */
+section {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.banniere {
+  background-color: #f3e7d3;
+}
+.lieu {
+  color: #e86a4f;
+  font-weight: bold;
+}
+h1 {
+  font-size: 44px;
+}
+
+.bouton {
+  display: inline-block;
+  padding: 14px 28px;
+  background-color: #1d3c4a;
+  color: white;
+  border-radius: 30px;
+  text-decoration: none;
+}
+
+.fonce {
+  background-color: #1d3c4a;
+  color: white;
+}
+
+footer {
+  background-color: #f3e7d3;
+  padding: 30px 40px;
+  text-align: center;
 }
